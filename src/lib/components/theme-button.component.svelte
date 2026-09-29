@@ -35,7 +35,7 @@
 </script>
 
 <div class="relative" bind:this={container}>
-	<button class="cursor-pointer flex items-center" onclick={handleShowMenu}>
+	<button class="cursor-pointer flex items-center content-container__small border-2 border-black px-2 py-1" onclick={handleShowMenu}>
 		{#if $theme === 'light'}
 			<MoonIcon width={20} height={20} />
 		{:else if $theme === 'dark'}
