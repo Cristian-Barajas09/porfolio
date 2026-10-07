@@ -47,7 +47,7 @@
 	<div
 		class={[
 			!showThemeMenu && 'hidden',
-			'absolute content-container bg-white dark:bg-dark p-3 right-0 border-2'
+			'absolute content-container bg-white dark:bg-dark p-3 right-0 border-2 z-10'
 		]}
 	>
 		<button
