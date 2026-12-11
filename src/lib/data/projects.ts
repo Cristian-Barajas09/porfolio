@@ -1,4 +1,4 @@
-import  { type Language, ANGULAR, LARAVEL } from "./languages";
+import  { type Language, ANGULAR, LARAVEL, PYTHON } from "./languages";
 
 export type Project = {
 	id: number;
@@ -40,7 +40,7 @@ export const projects: Project[] = [
 	{
 		id: 3,
 		title: "Cv Reader",
-		languages: [],
+		languages: [PYTHON],
 		description: `
 		API para leer (Actualmente solo pdf) Curriculumn Vitae y retornar la informacion
 		util para paginas donde se requiera obtener la informacion de la persona de manera automatica
