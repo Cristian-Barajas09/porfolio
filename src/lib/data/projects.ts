@@ -14,7 +14,7 @@ export type Project = {
 
 
 export const projects: Project[] = [
-	{
+	/* {
 		id: 1,
 		title: "HealthChecker",
 		languages: [
@@ -25,7 +25,7 @@ export const projects: Project[] = [
 		Una aplicación para hacer una revision del estado de tus sitios web
 		`,
 		inWork: true,
-	},
+	}, */
 	{
 		id: 2,
 		title: "Centro Medico Ser",
@@ -36,5 +36,16 @@ export const projects: Project[] = [
 		image: '/projects/centro-medico-ser.png',
 		link: 'https://centromedicoser.cl/',
 		inWork: false,
+	},
+	{
+		id: 3,
+		title: "Cv Reader",
+		languages: [],
+		description: `
+		API para leer (Actualmente solo pdf) Curriculumn Vitae y retornar la informacion
+		util para paginas donde se requiera obtener la informacion de la persona de manera automatica
+		`,
+		githubURL: "https://github.com/Cristian-Barajas09/cv_reader",
+		inWork: true,
 	},
 ];
