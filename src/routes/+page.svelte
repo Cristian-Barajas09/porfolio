@@ -1,28 +1,31 @@
-<script lang="ts">
-	import PresentationSection from '$lib/components/presentation-section.component.svelte';
-	import ProjectsSection from '$lib/components/projects-section.component.svelte';
-	import SkillsSection from '$lib/components/skills-section.component.svelte';
-	import WorkExperienceSection from '$lib/components/work-experience/work-experience-section.component.svelte';
+<script>
+	import ContactComponent from '$lib/components/sections/contact.component.svelte';
+	import PresentationComponent from '$lib/components/sections/presentation.component.svelte';
+	import ProjectsComponent from '$lib/components/sections/projects.component.svelte';
+	import SectionDividerComponent from '$lib/components/sections/section-divider.component.svelte';
+	import TechnologiesComponent from '$lib/components/sections/technologies.component.svelte';
+	import WorkExperienseComponent from '$lib/components/sections/work-experiense.component.svelte';
 </script>
 
-<svelte:head>
-	<title>Cristian's portfolio</title>
-</svelte:head>
-
-<PresentationSection />
-
-
-
-<section id="experience">
-	<WorkExperienceSection />
-</section>
-
-<section>
-	<SkillsSection />
-</section>
-
-<!-- projects section -->
-<section id="projects" class="p-2 flex flex-col gap-5">
-	<ProjectsSection />
-</section>
-<!-- end projects section -->
+<div class="max-w-[760px] mx-auto px-margin py-space-xl">
+	<div class="flex flex-col w-full">
+		<!-- PRESENTACIÓN / HERO -->
+		<PresentationComponent></PresentationComponent>
+		<!-- LÍNEA DIVISORIA EDITORIAL -->
+		<SectionDividerComponent></SectionDividerComponent>
+		<!-- EXPERIENCIA LABORAL -->
+		<WorkExperienseComponent></WorkExperienseComponent>
+		<!-- LÍNEA DIVISORIA EDITORIAL -->
+		<SectionDividerComponent></SectionDividerComponent>
+		<!-- PROYECTOS -->
+		<ProjectsComponent></ProjectsComponent>
+		<!-- LÍNEA DIVISORIA EDITORIAL -->
+		<SectionDividerComponent></SectionDividerComponent>
+		<!-- TECNOLOGÍAS -->
+		<TechnologiesComponent></TechnologiesComponent>
+		<!-- LÍNEA DIVISORIA EDITORIAL -->
+		<SectionDividerComponent></SectionDividerComponent>
+		<!-- CONTACTO -->
+		<ContactComponent></ContactComponent>
+	</div>
+</div>

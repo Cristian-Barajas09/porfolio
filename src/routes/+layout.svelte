@@ -1,60 +1,43 @@
-<script lang="ts">
-	import Navbar from '$lib/components/navbar.component.svelte';
-	import type { Attachment } from 'svelte/attachments';
-	import '../app.css';
-	import { theme, type Theme } from '$lib/store/theme';
-	import { onMount } from 'svelte';
-	import { browser } from '$app/environment';
-
+<script>
+	import HeaderComponent from '$lib/components/header/header.component.svelte';
+	import "../app.css";
 	let { children } = $props();
-
-	onMount(() => {
-		const getThemePreference = (): Theme => {
-			if (typeof localStorage !== 'undefined') {
-				return (localStorage.getItem("theme") as Theme | null) ?? "system"
-			}
-
-			return window.matchMedia("(prefers-color-scheme: dark)").matches
-				? "dark"
-				: "light"
-		}
-
-
-		theme.set(getThemePreference());
-	})
-
-
-	const attachTheme: Attachment<Document> = (element) => {
-		if (browser) {
-			const matchMedia = window.matchMedia("(prefers-color-scheme: dark)");
-	
-			theme.subscribe((newTheme) => {
-				const isDark = newTheme === "dark" || (newTheme === "system" && matchMedia.matches)
-
-				element.documentElement.setAttribute("data-theme", isDark ? "dark" : "light");
-			})
-		};
-
-	}
-
 </script>
 
+<svelte:head>
+	<meta content="web_standard" name="shell-type" />
+	<link href="https://fonts.googleapis.com" rel="preconnect" />
+	<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+	<link
+		href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&amp;display=swap"
+		rel="stylesheet"
+	/>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+		rel="stylesheet"
+	/>
+	<link
+		href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+		rel="stylesheet"
+	/>
+</svelte:head>
 
-<svelte:document {@attach attachTheme} />
+<HeaderComponent />
 
-<Navbar />
-
-<main class="flex flex-col gap-5 p-3 min-h-screen">
+<main class="w-full pt-20 bg-surface min-h-screen">
 	{@render children()}
 </main>
 
-<footer class="p-4">
-	<div class="flex justify-end p-3 bg-white dark:bg-[#1a1a1a] border-2">
+<footer class="w-full bg-surface-container-low">
+	<div
+		class="max-w-[760px] mx-auto px-margin py-space-xl flex flex-col sm:flex-row items-baseline justify-between gap-space-md"
+	>
+		<p class="text-secondary font-body-sm text-body-sm">
+			San Cristóbal, Venezuela · Disponible para trabajo remoto
+		</p>
 		<a
-			class="dark:bg-[#1a1a1a] content-container hovered-container transition-all bg-white border-2 px-2 py-1"
-			href="mailto:cristian.barajasdev+portfolio@gmail.com"
+			class="text-primary hover:text-primary-container font-label-md text-label-md transition-colors inline-flex items-center gap-space-xs"
+			href="mailto:cristian.barajasdev@gmail.com">Correo ↗</a
 		>
-			<span class="dark:text-gray-100"> Contacto </span>
-		</a>
 	</div>
 </footer>
