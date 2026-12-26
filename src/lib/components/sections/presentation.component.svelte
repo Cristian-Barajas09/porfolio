@@ -17,7 +17,7 @@
 			<div class="flex items-center gap-space-md pt-space-xs">
 				<a
 					class="font-label-md text-label-md text-primary hover:text-primary-container inline-flex items-center gap-1 underline underline-offset-4 decoration-primary/40 hover:decoration-primary transition-all"
-					href="https://github.com"
+					href="https://github.com/Cristian-Barajas09"
 					rel="noopener noreferrer"
 					target="_blank"
 				>
@@ -26,7 +26,7 @@
 				<span class="text-outline-variant font-light">·</span>
 				<a
 					class="font-label-md text-label-md text-primary hover:text-primary-container inline-flex items-center gap-1 underline underline-offset-4 decoration-primary/40 hover:decoration-primary transition-all"
-					href="https://linkedin.com"
+					href="https://www.linkedin.com/in/cristian-alejandro-barajas-bol%C3%ADvar/"
 					rel="noopener noreferrer"
 					target="_blank"
 				>
@@ -35,7 +35,7 @@
 				<span class="text-outline-variant font-light">·</span>
 				<a
 					class="font-label-md text-label-md text-primary hover:text-primary-container inline-flex items-center gap-1 underline underline-offset-4 decoration-primary/40 hover:decoration-primary transition-all"
-					href="mailto:cristian@example.com"
+					href="mailto:cristian.barajasdev@gmail.com"
 				>
 					Correo <span class="text-xs">↗</span>
 				</a>

@@ -37,7 +37,7 @@
 		</p>
 		<a
 			class="text-primary hover:text-primary-container font-label-md text-label-md transition-colors inline-flex items-center gap-space-xs"
-			href="mailto:cristian@example.com">Correo ↗</a
+			href="mailto:cristian.barajasdev@gmail.com">Correo ↗</a
 		>
 	</div>
 </footer>
